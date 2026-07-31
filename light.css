@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(212, 247, 247);
+}
+
+.traffic-light{
+    background-color: rgb(151, 240, 240);
+    width: 120px;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.light {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    margin: 15px;
+}
+
+.red:hover {
+    background-color: red;
+
+}
+
+.yellow:hover {
+    background-color: yellow;
+}
+
+.Green:hover{
+    background-color: green;
+}
